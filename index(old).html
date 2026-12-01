@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Debasish Singha Roy — Senior Web &amp; Software Developer · Portfolio</title>
+<meta name="description" content="Portfolio of Debasish Singha Roy, Senior Web & Software Developer — 62 live WordPress, WooCommerce and custom PHP builds across the US, UK, Canada, Australia and India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#F6F3EC;
+    --bg-alt:#EEE9DE;
+    --card:#FFFDF8;
+    --ink:#1C1B18;
+    --ink-soft:#4A463F;
+    --muted:#7D776C;
+    --accent:#1F4D43;        /* deep emerald */
+    --accent-2:#B08A4E;      /* brass */
+    --line:rgba(28,27,24,.11);
+    --line-strong:rgba(28,27,24,.22);
+    --radius:16px;
+    --shadow:0 28px 60px -30px rgba(28,27,24,.28);
+    --serif:'Fraunces', Georgia, serif;
+    --sans:'Manrope', system-ui, sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:90px}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;-webkit-font-smoothing:antialiased;
+       padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;letter-spacing:-.015em}
+  p{margin:0;line-height:1.7;color:var(--ink-soft)}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 44px}
+  @media(max-width:640px){.wrap{padding:0 20px}}
+  .label{font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--accent-2);display:flex;align-items:center;gap:12px}
+  .label::before{content:"";width:28px;height:1px;background:currentColor}
+  ::selection{background:var(--accent);color:#fff}
+
+  /* ---------- gate ---------- */
+  .work-gate{position:relative;margin-top:6px;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--bg-alt);min-height:520px;display:grid;place-items:center;padding:40px 20px}
+  .work-gate .ghost{position:absolute;inset:28px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;filter:blur(7px);opacity:.75;pointer-events:none}
+  @media(max-width:1020px){.work-gate .ghost{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:640px){.work-gate .ghost{grid-template-columns:1fr;inset:16px}}
+  .work-gate .ghost div{background:var(--card);border:1px solid var(--line);border-radius:16px;display:flex;flex-direction:column}
+  .work-gate .ghost div::before{content:"";display:block;aspect-ratio:16/10.5;background:linear-gradient(135deg,var(--line),transparent 70%);border-bottom:1px solid var(--line)}
+  .work-gate .ghost div::after{content:"";display:block;height:14px;width:60%;margin:22px 24px;border-radius:7px;background:var(--line-strong)}
+  .work-gate .gate-box{position:relative;z-index:2}
+  @media(max-width:640px){.work-gate{padding:24px 14px;min-height:460px}.work-gate .gate-box{padding:36px 22px 30px}}
+  .gate-lock{width:54px;height:54px;border-radius:50%;margin:0 auto 22px;display:grid;place-items:center;border:1px solid var(--line-strong);color:var(--accent)}
+  .gate-lock svg{width:22px;height:22px}
+  .gate-ask{margin-top:20px;font-size:13px;color:var(--muted)}
+  .gate-ask a{color:var(--accent);font-weight:600;border-bottom:1px solid currentColor}
+  .gate-box{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:52px 42px 40px;max-width:400px;width:100%;text-align:center;box-shadow:var(--shadow)}
+  .gate-box h2{font-size:28px;margin-bottom:10px}
+  .gate-box p{font-size:14px;margin-bottom:28px;color:var(--muted)}
+  .gate-box input{width:100%;padding:14px 18px;border-radius:12px;border:1px solid var(--line-strong);font:inherit;font-size:14.5px;margin-bottom:12px;background:var(--bg);color:var(--ink);text-align:center;letter-spacing:.08em}
+  .gate-box input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(31,77,67,.12)}
+  .gate-box button{width:100%;padding:14px;border-radius:100px;border:none;background:var(--ink);color:#fff;font:inherit;font-size:14.5px;font-weight:600;cursor:pointer;transition:background .2s}
+  .gate-box button:hover{background:var(--accent)}
+  .gate-error{color:#A4472F;font-size:13px;margin-top:12px;display:none}
+
+  /* ---------- nav ---------- */
+  nav{position:sticky;top:0;z-index:50;background:rgba(246,243,236,.82);backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:74px}
+  .logo{display:flex;align-items:center;gap:12px;font-weight:600;font-size:15px}
+  .logo .mono{width:38px;height:38px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-family:var(--serif);font-size:15px;font-style:italic}
+  .logo small{display:block;font-weight:400;font-size:12px;color:var(--muted)}
+  .nav-links{display:flex;gap:36px;font-size:14px;font-weight:500}
+  .nav-links a{color:var(--ink-soft);position:relative}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:-6px;height:1px;width:0;background:var(--ink);transition:width .25s}
+  .nav-links a:hover{color:var(--ink)} .nav-links a:hover::after{width:100%}
+  .nav-links a.active{color:var(--ink)} .nav-links a.active::after{width:100%}
+  .nav-right{display:flex;align-items:center;gap:10px}
+  /* ---------- mobile menu ---------- */
+  .menu-btn{display:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line-strong);background:var(--card);color:var(--ink);cursor:pointer;place-items:center;padding:0}
+  .menu-btn:focus-visible{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(31,77,67,.15)}
+  .menu-btn .bars{position:relative;width:18px;height:12px}
+  .menu-btn .bars i{position:absolute;left:0;width:100%;height:1.6px;border-radius:2px;background:currentColor;transition:transform .3s cubic-bezier(.2,.7,.2,1),opacity .2s,top .3s}
+  .menu-btn .bars i:nth-child(1){top:0} .menu-btn .bars i:nth-child(2){top:5.2px} .menu-btn .bars i:nth-child(3){top:10.4px}
+  body.menu-open .menu-btn .bars i:nth-child(1){top:5.2px;transform:rotate(45deg)}
+  body.menu-open .menu-btn .bars i:nth-child(2){opacity:0}
+  body.menu-open .menu-btn .bars i:nth-child(3){top:5.2px;transform:rotate(-45deg)}
+  .mnav{position:fixed;left:0;right:0;top:74px;bottom:0;z-index:49;background:var(--bg);display:flex;flex-direction:column;
+        padding:26px 22px calc(28px + env(safe-area-inset-bottom,0));overflow-y:auto;
+        opacity:0;visibility:hidden;transform:translateY(-10px);transition:opacity .25s,transform .3s cubic-bezier(.2,.7,.2,1),visibility 0s .3s}
+  body.menu-open .mnav{opacity:1;visibility:visible;transform:none;transition:opacity .25s,transform .3s cubic-bezier(.2,.7,.2,1)}
+  .mnav .label{margin-bottom:14px}
+  .mnav ol{list-style:none;margin:0;padding:0}
+  .mnav li a{display:flex;align-items:baseline;gap:16px;padding:18px 2px;border-bottom:1px solid var(--line);font-family:var(--serif);font-size:32px;line-height:1.1;color:var(--ink)}
+  .mnav li a span{font-family:var(--sans);font-size:12px;letter-spacing:.14em;color:var(--accent-2);font-weight:600;min-width:24px}
+  .mnav li a.active{color:var(--accent)} .mnav li a.active em{font-style:italic}
+  .mnav li a em{font-style:normal}
+  .mnav li a::after{content:"→";margin-left:auto;font-family:var(--sans);font-size:18px;color:var(--muted);transition:transform .2s}
+  .mnav li a:active::after{transform:translateX(4px)}
+  .mnav-foot{margin-top:auto;padding-top:34px;display:grid;gap:12px}
+  .mnav-foot .btn{justify-content:center;width:100%;padding:15px}
+  .mnav-foot p{font-size:13px;text-align:center;color:var(--muted)}
+  body.menu-open{overflow:hidden}
+  @media(max-width:860px){.nav-links{display:none}.menu-btn{display:grid}}
+  @media(min-width:861px){.mnav{display:none}}
+  @media(max-width:480px){.nav-right .hire{display:none}.logo small{display:none}}
+  .btn{display:inline-flex;align-items:center;gap:10px;font:inherit;font-size:14px;font-weight:600;padding:12px 24px;border-radius:100px;cursor:pointer;transition:all .2s;border:1px solid var(--ink)}
+  .btn-dark{background:var(--ink);color:#fff}
+  .btn-dark:hover{background:var(--accent);border-color:var(--accent)}
+  .btn-ghost{background:transparent;color:var(--ink)}
+  .btn-ghost:hover{background:var(--ink);color:#fff}
+  .btn svg{width:15px;height:15px}
+
+  /* ---------- hero ---------- */
+  .hero{padding:96px 0 70px;position:relative}
+  .hero-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:70px;align-items:end}
+  @media(max-width:960px){.hero-grid{grid-template-columns:1fr;gap:40px}}
+  .hero h1{font-size:clamp(44px,6.6vw,92px);line-height:1.0;margin:26px 0 30px;font-weight:400}
+  .hero h1 em{font-style:italic;color:var(--accent)}
+  .hero .lead{font-size:17px;max-width:560px}
+  .hero-ctas{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}
+  .hero-card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:var(--shadow)}
+  .hero-card .row{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+  .hero-card .row:last-child{border-bottom:none;padding-bottom:0}
+  .hero-card .row:first-child{padding-top:0}
+  .hero-card b{font-family:var(--serif);font-size:38px;font-weight:500;line-height:1}
+  .hero-card span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .avail{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;color:var(--accent);margin-bottom:20px}
+  .avail i{width:8px;height:8px;border-radius:50%;background:#3FA37B;box-shadow:0 0 0 4px rgba(63,163,123,.18)}
+
+  /* marquee of stack */
+  .stack{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;background:var(--bg-alt)}
+  .stack-track{display:flex;gap:56px;padding:20px 0;width:max-content;animation:scroll 40s linear infinite;font-family:var(--serif);font-size:22px;font-style:italic;color:var(--ink-soft)}
+  .stack-track span{display:flex;align-items:center;gap:56px;white-space:nowrap}
+  .stack-track span::after{content:"✦";font-style:normal;font-size:12px;color:var(--accent-2)}
+  @keyframes scroll{to{transform:translateX(-50%)}}
+  @media(prefers-reduced-motion:reduce){.stack-track{animation:none}}
+
+  /* ---------- section ---------- */
+  section{padding:110px 0}
+  .sec-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:56px;flex-wrap:wrap}
+  .sec-head h2{font-size:clamp(34px,4.2vw,56px);line-height:1.05;margin-top:18px;max-width:720px;font-weight:400}
+  .sec-head h2 em{font-style:italic;color:var(--accent)}
+  .sec-head p{max-width:420px}
+
+  /* ---------- toolbar ---------- */
+  .toolbar{position:sticky;top:74px;z-index:40;background:rgba(246,243,236,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+           padding:16px 0;margin:0 0 30px;border-bottom:1px solid var(--line)}
+  .toolbar-inner{display:flex;gap:14px 18px;align-items:flex-start;flex-wrap:wrap}
+  /* desktop / tablet: every category visible, wrapping onto extra lines */
+  .chips{display:flex;gap:8px;flex-wrap:wrap;flex:1 1 560px;padding:2px;min-width:0}
+  .controls{flex:0 0 auto}
+  /* phones: one swipeable row of categories, with a fade hinting there's more */
+  @media(max-width:640px){
+    .toolbar{position:relative;top:auto}                    /* not sticky, but still above the cards */
+    .chips{flex:1 1 100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+           -webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:36px}
+    .chips::-webkit-scrollbar{display:none}
+  }
+  .chip{font:inherit;font-size:13px;font-weight:500;padding:9px 16px;border-radius:100px;border:1px solid var(--line-strong);background:transparent;color:var(--ink-soft);cursor:pointer;white-space:nowrap;transition:all .18s;display:flex;align-items:center;gap:8px}
+  .chip sup{font-size:10.5px;font-weight:700;color:var(--muted);top:0}
+  .chip:hover{border-color:var(--ink);color:var(--ink)}
+  .chip.active{background:var(--ink);border-color:var(--ink);color:#fff}
+  .chip.active sup{color:rgba(255,255,255,.6)}
+  .controls{display:flex;gap:10px;flex-wrap:wrap}
+  .flagsvg{display:inline-block;width:22px;height:15px;border-radius:3px;overflow:hidden;flex:none;box-shadow:0 0 0 1px rgba(0,0,0,.12)}
+  .flagsvg svg{display:block;width:100%;height:100%}
+  .cdrop{position:relative;z-index:70}
+  .cdrop-btn{font:inherit;font-size:13.5px;font-weight:500;color:var(--ink);background:var(--card);border:1px solid var(--line-strong);border-radius:100px;height:42px;
+             display:flex;align-items:center;gap:10px;padding:0 16px 0 14px;cursor:pointer;min-width:230px;width:100%;transition:border-color .18s}
+  .cdrop-btn:hover{border-color:var(--ink)}
+  .cdrop-btn:focus-visible,.cdrop.open .cdrop-btn{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(31,77,67,.12)}
+  .cdrop-btn .globe{width:16px;height:16px;color:var(--accent);flex:none}
+  .cdrop-btn .lbl{flex:1;text-align:left;white-space:nowrap}
+  .cdrop-btn .n{font-size:11px;font-weight:700;color:var(--muted)}
+  .cdrop-btn .caret{width:12px;height:12px;color:var(--muted);transition:transform .2s;flex:none}
+  .cdrop.open .caret{transform:rotate(180deg)}
+  .cdrop-list{position:absolute;right:0;top:calc(100% + 8px);z-index:80;max-height:min(70vh,460px);overflow-y:auto;min-width:270px;margin:0;padding:8px;list-style:none;background:var(--card);
+              border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);opacity:0;transform:translateY(-6px);pointer-events:none;transition:all .18s}
+  .cdrop.open .cdrop-list{opacity:1;transform:none;pointer-events:auto}
+  .cdrop-list .hd{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--muted);padding:8px 12px 10px}
+  .cdrop-list li[role=option]{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;cursor:pointer;font-size:14px;color:var(--ink)}
+  .cdrop-list li[role=option] .nm{flex:1}
+  .cdrop-list li[role=option] small{display:block;font-size:11.5px;color:var(--muted);margin-top:1px}
+  .cdrop-list li[role=option] .ct{font-size:12px;font-weight:700;color:var(--muted);background:var(--bg-alt);border-radius:100px;padding:3px 9px;min-width:28px;text-align:center}
+  .cdrop-list li[role=option]:hover,.cdrop-list li[role=option].focus{background:var(--bg-alt)}
+  .cdrop-list li[role=option][aria-selected=true]{background:var(--ink);color:var(--card)}
+  .cdrop-list li[role=option][aria-selected=true] small{color:inherit;opacity:.7}
+  .cdrop-list li[role=option][aria-selected=true] .ct{background:rgba(255,255,255,.16);color:inherit}
+  .cdrop-list li[aria-disabled=true]{opacity:.38;cursor:not-allowed}
+  .cdrop-list .globe-ico{width:22px;height:15px;display:grid;place-items:center;color:var(--accent);flex:none}
+  .cdrop-list .globe-ico svg{width:16px;height:16px}
+  .cdrop-list li[aria-selected=true] .globe-ico{color:inherit}
+  .search input{font:inherit;font-size:13.5px;font-weight:500;color:var(--ink);background:var(--card);border:1px solid var(--line-strong);border-radius:100px;height:42px}
+  .search input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(31,77,67,.12)}
+  .search{position:relative}
+  .search input{padding:0 16px 0 40px;width:200px}
+  .search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:15px;height:15px;color:var(--muted)}
+  @media(max-width:640px){.controls,.cdrop,.search,.search input{width:100%}.cdrop-list{left:0;right:0;min-width:0}}
+  .result-line{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted);margin-bottom:26px;gap:12px;flex-wrap:wrap}
+  .result-line b{color:var(--ink);font-weight:600}
+  .reset{font:inherit;font-size:13px;background:none;border:none;color:var(--accent);cursor:pointer;font-weight:600;padding:0;display:none}
+
+  /* ---------- cards ---------- */
+  .grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  @media(max-width:1020px){.grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:640px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;
+        transition:transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s, border-color .35s;animation:rise .5s both}
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--line-strong)}
+  @keyframes rise{from{opacity:0;transform:translateY(14px)}}
+  .shot{position:relative;display:block;aspect-ratio:16/10.5;background:var(--bg-alt);border-bottom:1px solid var(--line);overflow:hidden}
+  .shot .bar{position:absolute;inset:0 0 auto 0;height:26px;background:rgba(255,253,248,.94);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:5px;padding:0 11px;z-index:2}
+  .shot .bar i{width:7px;height:7px;border-radius:50%;background:var(--line-strong)}
+  .shot .bar em{font-style:normal;font-size:10.5px;color:var(--muted);margin-left:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .shot img{position:absolute;top:26px;left:0;width:100%;height:calc(100% - 26px);object-fit:cover;object-position:top center;transition:transform 1.2s cubic-bezier(.2,.7,.2,1), opacity .5s;opacity:0}
+  .shot img.loaded{opacity:1}
+  .card:hover .shot img{transform:scale(1.04)}
+  .shot .ph{position:absolute;inset:26px 0 0;display:grid;place-items:center;font-family:var(--serif);font-size:46px;font-style:italic;color:var(--accent);opacity:.35}
+  .shot .view{position:absolute;right:14px;bottom:14px;z-index:3;background:var(--ink);color:#fff;font-size:12px;font-weight:600;padding:8px 14px;border-radius:100px;opacity:0;transform:translateY(8px);transition:all .3s}
+  .card:hover .shot .view{opacity:1;transform:none}
+  .new-tag{position:absolute;left:14px;top:40px;z-index:3;background:var(--accent-2);color:#fff;font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:5px 10px;border-radius:100px}
+  .body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1}
+  .meta{display:flex;justify-content:space-between;align-items:center;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--muted);margin-bottom:12px;gap:10px}
+  .meta .cat{color:var(--accent)}
+  .flag{display:inline-flex;align-items:center;gap:6px;letter-spacing:.06em;white-space:nowrap}
+  .flag .flagsvg{width:18px;height:12px;border-radius:2px}
+  .card h3{font-size:22px;line-height:1.2;margin-bottom:10px}
+  .card p{font-size:13.5px;flex:1;margin-bottom:20px}
+  .links{display:flex;gap:18px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--line)}
+  .links a{font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:6px;color:var(--ink)}
+  .links a svg{width:12px;height:12px;transition:transform .2s}
+  .links a:hover{color:var(--accent)} .links a:hover svg{transform:translate(2px,-2px)}
+  .links a.dev{color:var(--muted)}
+  .empty{grid-column:1/-1;text-align:center;padding:80px 20px;border:1px dashed var(--line-strong);border-radius:var(--radius);display:none}
+  .empty h3{font-size:26px;margin-bottom:8px}
+
+  /* ---------- about / experience ---------- */
+  .about{background:var(--ink);color:#EDE8DE}
+  .about p{color:#B9B2A5}
+  .about .sec-head h2{color:#fff}
+  .about .sec-head h2 em{color:#D7B77F}
+  .about-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:80px}
+  @media(max-width:960px){.about-grid{grid-template-columns:1fr;gap:56px}}
+  .about h4{font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:#D7B77F;margin:0 0 22px;font-weight:600}
+  .skills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:44px}
+  .skills span{font-size:13px;padding:8px 14px;border:1px solid rgba(255,255,255,.16);border-radius:100px;color:#E3DDD1}
+  .edu div{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+  .edu b{display:block;font-family:var(--serif);font-weight:500;font-size:18px;color:#fff;margin-bottom:4px}
+  .edu small{font-size:13px;color:#9C9588}
+  .timeline{border-left:1px solid rgba(255,255,255,.14);padding-left:34px}
+  .job{position:relative;padding-bottom:40px}
+  .job:last-child{padding-bottom:0}
+  .job::before{content:"";position:absolute;left:-39px;top:8px;width:9px;height:9px;border-radius:50%;background:var(--ink);border:1px solid #D7B77F}
+  .job.current::before{background:#D7B77F}
+  .job .yr{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#D7B77F;font-weight:600}
+  .job h3{font-size:24px;color:#fff;margin:8px 0 4px}
+  .job .co{font-size:14px;color:#CFC8BB;margin-bottom:10px}
+  .job p{font-size:13.5px}
+  .job ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+  .job li{font-size:13.5px;color:#B9B2A5;padding-left:20px;position:relative;line-height:1.6}
+  .job li::before{content:"—";position:absolute;left:0;color:#D7B77F}
+
+  /* ---------- services ---------- */
+  .svc-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+  @media(max-width:960px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.svc-grid{grid-template-columns:1fr}}
+  .svc{padding:34px 28px 34px 0;border-bottom:1px solid var(--line)}
+  .svc + .svc{padding-left:28px;border-left:1px solid var(--line)}
+  @media(max-width:960px){.svc:nth-child(3){padding-left:0;border-left:none}}
+  @media(max-width:560px){.svc,.svc + .svc{padding-left:0;border-left:none}}
+  .svc .n{font-family:var(--serif);font-style:italic;color:var(--accent-2);font-size:18px}
+  .svc h3{font-size:22px;margin:18px 0 10px}
+  .svc p{font-size:13.5px}
+
+  /* ---------- contact ---------- */
+  .contact{text-align:center;padding:130px 0 110px;border-top:1px solid var(--line)}
+  .contact h2{font-size:clamp(40px,6vw,82px);line-height:1.02;font-weight:400;margin:22px auto 26px;max-width:900px}
+  .contact h2 em{font-style:italic;color:var(--accent)}
+  .contact .label{justify-content:center}
+  .contact .label::after{content:"";width:28px;height:1px;background:currentColor}
+  .contact p{max-width:520px;margin:0 auto 36px}
+  .contact .mail{font-family:var(--serif);font-size:clamp(20px,2.6vw,30px);border-bottom:1px solid var(--line-strong);padding-bottom:4px;transition:color .2s,border-color .2s}
+  .contact .mail:hover{color:var(--accent);border-color:var(--accent)}
+  .contact .ctas{display:flex;gap:12px;justify-content:center;margin-top:40px;flex-wrap:wrap}
+  footer{border-top:1px solid var(--line);padding:30px 0}
+  .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:var(--muted)}
+
+  /* ---------- dark ---------- */
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#141412;--bg-alt:#1B1B18;--card:#1E1E1B;--ink:#F1ECE2;--ink-soft:#C9C2B5;--muted:#8E877A;
+      --accent:#7FC3AE;--accent-2:#D3B27A;--line:rgba(241,236,226,.10);--line-strong:rgba(241,236,226,.22);
+      --shadow:0 28px 60px -30px rgba(0,0,0,.7);
+    }
+    nav{background:rgba(20,20,18,.82)} .toolbar{background:rgba(20,20,18,.92)}
+    .shot .bar{background:rgba(30,30,27,.94)}
+    .btn-dark,.chip.active,.gate-box button,.logo .mono,.shot .view{background:var(--ink);color:#141412}
+    .btn-dark:hover,.gate-box button:hover{background:var(--accent);color:#141412}
+    .btn-ghost:hover{color:#141412}
+    .chip.active sup{color:rgba(20,20,18,.55)}
+    .about{background:#0D0D0C}
+    .job::before{background:#0D0D0C}
+  }
+
+  /* ---------- mobile menu: compact size ---------- */
+  .mnav{padding:18px 20px calc(22px + env(safe-area-inset-bottom,0))}
+  .mnav .label{margin-bottom:6px}
+  .mnav li a{padding:13px 2px;font-size:24px;gap:14px}
+  .mnav li a span{font-size:11px;min-width:22px}
+  .mnav li a::after{font-size:15px}
+  .mnav-foot{padding-top:24px;gap:10px}
+  .mnav-foot .btn{padding:12px;font-size:13.5px}
+  .mnav-foot p{font-size:12px}
+</style>
+</head>
+<body>
+
+<!-- ============ SITE ============ -->
+<div id="site">
+<nav>
+  <div class="wrap nav-inner">
+    <a href="#top" class="logo"><span class="mono">DR</span><span>Debasish Singha Roy<small>Senior Web &amp; Software Developer</small></span></a>
+    <div class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#about">Experience</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-right">
+      <a href="mailto:singharoy.debasish94@gmail.com" class="btn btn-dark hire">Hire me</a>
+      <button type="button" class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mnav">
+        <span class="bars"><i></i><i></i><i></i></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- mobile / tablet menu -->
+<div class="mnav" id="mnav" aria-label="Site menu">
+  <div class="label">Menu</div>
+  <ol>
+    <li><a href="#top"><span>01</span><em>Home</em></a></li>
+    <li><a href="#work"><span>02</span><em>Work</em></a></li>
+    <li><a href="#about"><span>03</span><em>Experience</em></a></li>
+    <li><a href="#services"><span>04</span><em>Services</em></a></li>
+    <li><a href="#contact"><span>05</span><em>Contact</em></a></li>
+  </ol>
+  <div class="mnav-foot">
+    <a href="mailto:singharoy.debasish94@gmail.com" class="btn btn-dark">Hire me — send an email</a>
+    <a href="tel:+919641391854" class="btn btn-ghost">Call +91 96413 91854</a>
+    <p>Kolkata, India · Available for new projects</p>
+  </div>
+</div>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="label">Portfolio · Kolkata, India</div>
+      <h1>Websites, stores &amp; software — <em>built to ship.</em></h1>
+      <p class="lead">I'm Debasish, a Senior Web &amp; Software Developer with 10+ years of experience building WooCommerce storefronts, custom WordPress themes and plugins, REST API integrations and core PHP applications for clients across five countries.</p>
+      <div class="hero-ctas">
+        <a href="#work" class="btn btn-dark">Browse the work
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+        <a href="#about" class="btn btn-ghost">Experience</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <div class="avail"><i></i>Senior Developer · Shyam Future Tech</div>
+      <div class="row"><b id="statProjects">62</b><span>Live projects</span></div>
+      <div class="row"><b>10+</b><span>Years experience</span></div>
+      <div class="row"><b id="statCountries">5</b><span>Countries</span></div>
+      <div class="row"><b>8</b><span>Industries</span></div>
+    </aside>
+  </div>
+</header>
+
+<div class="stack" aria-hidden="true">
+  <div class="stack-track">
+    <span>WordPress</span><span>WooCommerce</span><span>Core PHP</span><span>Custom Plugins</span><span>REST APIs</span><span>Payment Gateways</span><span>ACF &amp; Custom Post Types</span><span>Multisite</span><span>Performance &amp; Security</span><span>OpenCart</span><span>POS Software</span>
+    <span>WordPress</span><span>WooCommerce</span><span>Core PHP</span><span>Custom Plugins</span><span>REST APIs</span><span>Payment Gateways</span><span>ACF &amp; Custom Post Types</span><span>Multisite</span><span>Performance &amp; Security</span><span>OpenCart</span><span>POS Software</span>
+  </div>
+</div>
+
+<!-- ============ WORK ============ -->
+<section id="work" style="padding-bottom:90px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="label">Selected work · Project index</div>
+        <h2>A working record of <em>sites I've shipped.</em></h2>
+      </div>
+      <p>Every entry is a live client build — retail, trades, wellness, nonprofits, hospitality, AI and media. Filter by industry or country, or search by name.</p>
+    </div>
+
+    <!-- locked state: shown until the access code is entered -->
+    <div class="work-gate" id="workGate">
+      <div class="ghost" aria-hidden="true"><div></div><div></div><div></div><div></div><div></div><div></div></div>
+      <div class="gate-box">
+        <div class="gate-lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="10.5" width="16" height="10" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></svg></div>
+        <h2>Private project index</h2>
+        <p>Client work is shared on request. Enter the access code to browse all <span class="js-count">62</span> projects.</p>
+        <input type="password" id="gate-input" placeholder="Access code" autocomplete="off" aria-label="Access code" onkeydown="if(event.key==='Enter') checkPassword()">
+        <button onclick="checkPassword()">Unlock projects</button>
+        <div class="gate-error" id="gate-error" role="alert">That code isn't right — try again.</div>
+        <div class="gate-ask">Need access? <a href="mailto:singharoy.debasish94@gmail.com?subject=Portfolio%20access%20code">Request the code</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="workContent" hidden>
+  <div class="toolbar">
+    <div class="wrap toolbar-inner">
+      <div class="chips" id="chips"></div>
+      <div class="controls">
+        <div class="cdrop" id="cdrop">
+          <button type="button" class="cdrop-btn" id="cdropBtn" aria-haspopup="listbox" aria-expanded="false" aria-label="Filter by country">
+            <span id="cdropIco"></span><span class="lbl" id="cdropLabel">All countries</span><span class="n" id="cdropN"></span>
+            <svg class="caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <ul class="cdrop-list" id="cdropList" role="listbox" aria-label="Countries" tabindex="-1"></ul>
+        </div>
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="Search projects" aria-label="Search projects">
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="result-line"><span id="countNote">Showing 62 of 62</span><button class="reset" id="reset">Clear filters ×</button></div>
+    <div class="grid" id="grid">
+      <div class="empty" id="empty"><h3>No projects match</h3><p>Try another industry or country.</p></div>
+    </div>
+  </div>
+  </div><!-- /#workContent -->
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="label">Experience</div>
+        <h2>A decade of <em>PHP, WordPress &amp; commerce.</em></h2>
+      </div>
+      <p>Reliable, hands-on developer taking projects from architecture to deployment and post-launch support — working directly with clients to turn requirements into working software.</p>
+    </div>
+    <div class="about-grid">
+      <div>
+        <h4>Technical skills</h4>
+        <div class="skills">
+          <span>Core PHP</span><span>WordPress</span><span>WooCommerce</span><span>Custom Plugin Development</span><span>Custom Themes &amp; Page Builders</span><span>REST API Integration</span><span>Payment Gateways</span><span>ACF &amp; Custom Post Types</span><span>Hooks, Filters &amp; Plugin API</span><span>WordPress Multisite</span><span>Performance &amp; Security</span><span>OpenCart</span><span>POS Software</span><span>HTML5 / CSS3</span><span>JavaScript</span><span>Oracle 10g</span><span>phpMyAdmin</span>
+        </div>
+        <h4>Education</h4>
+        <div class="edu">
+          <div><b>Master of Computer Applications</b><small>Greater Kolkata College of Engineering &amp; Management · WBUT · 2011–2014</small></div>
+          <div><b>Bachelor of Computer Applications</b><small>Siliguri Institute of Technology · WBUT · 2008–2011</small></div>
+          <div><b>Training &amp; certifications</b><small>ASP.NET — Siliguri Institute of Technology (2010) · VB.NET using C# — CMC Park Street</small></div>
+        </div>
+        <h4 style="margin-top:44px">Languages</h4>
+        <div class="skills"><span>English</span><span>Bengali</span><span>Hindi</span></div>
+      </div>
+      <div class="timeline">
+        <div class="job current">
+          <div class="yr">2022 — Present</div>
+          <h3>Senior Web &amp; Software Developer</h3>
+          <div class="co">Shyam Future Tech Pvt. Ltd.</div>
+          <ul>
+            <li>Built and integrated third-party and custom REST APIs connecting WordPress/WooCommerce to external systems.</li>
+            <li>Developed custom WordPress plugins from scratch, and custom themes from HTML designs, including page builders.</li>
+            <li>End-to-end WooCommerce: catalogues, cart/checkout customisation, order management, shipping and tax rules.</li>
+            <li>Integrated multiple payment gateways — callbacks, refunds and transaction verification.</li>
+            <li>Performance optimisation, security hardening, multisite setups and role-based dashboards.</li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="yr">2019 — 2022</div>
+          <h3>Junior Web &amp; Software Developer</h3>
+          <div class="co">Anzen Exports Pvt. Ltd.</div>
+          <p>Core PHP, WordPress, WooCommerce, POS software, HTML5, CSS3 and JavaScript.</p>
+        </div>
+        <div class="job">
+          <div class="yr">2016 — 2019</div>
+          <h3>Junior Web &amp; Software Developer</h3>
+          <div class="co">Bluewaves Media</div>
+          <p>Core PHP, WordPress, OpenCart, WooCommerce, POS software, HTML5, CSS3 and JavaScript.</p>
+        </div>
+        <div class="job">
+          <div class="yr">2015 — 2016</div>
+          <h3>Junior Web-based Software Developer</h3>
+          <div class="co">Redoq Software</div>
+          <p>Core PHP, WordPress, POS software, HTML, CSS and JavaScript.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="label">Services</div>
+        <h2>What I can <em>build for you.</em></h2>
+      </div>
+    </div>
+    <div class="svc-grid">
+      <div class="svc"><span class="n">i.</span><h3>WooCommerce stores</h3><p>Catalogues, custom checkout, order flows, shipping &amp; tax rules and payment gateway integration.</p></div>
+      <div class="svc"><span class="n">ii.</span><h3>Custom WordPress</h3><p>Themes coded from your designs, custom post types, ACF content models and page builders.</p></div>
+      <div class="svc"><span class="n">iii.</span><h3>Plugins &amp; APIs</h3><p>Bespoke plugins and REST API integrations that connect your site to the systems you already use.</p></div>
+      <div class="svc"><span class="n">iv.</span><h3>Care &amp; performance</h3><p>Caching, query optimisation, security hardening, multisite management and post-launch support.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="label">Contact</div>
+    <h2>Have a project in mind? <em>Let's talk.</em></h2>
+    <p>Available for WordPress, WooCommerce and custom PHP work — from a single plugin to a full build.</p>
+    <a class="mail" href="mailto:singharoy.debasish94@gmail.com">singharoy.debasish94@gmail.com</a>
+    <div class="ctas">
+      <a href="mailto:singharoy.debasish94@gmail.com" class="btn btn-dark">Send an email</a>
+      <a href="tel:+919641391854" class="btn btn-ghost">+91 96413 91854</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Debasish Singha Roy. All rights reserved.</span>
+    <span id="footNote">62 sites across the US, UK, Canada, Australia &amp; India</span>
+  </div>
+</footer>
+</div><!-- /#site -->
+
+<script>
+/* ===================================================================
+   PROJECT DATA — edit here to add, remove or re-tag projects.
+   cat:     fash | prof | trade | well | comm | media | event | hosp
+   country: US | UK | CA | AU | IN   (add new codes to COUNTRIES below)
+   isNew:   true shows a "New" badge and sorts the project first
+   =================================================================== */
+const CATEGORIES = {
+  fash:'Retail & E-commerce', prof:'Professional Services', trade:'Trades & Home', well:'Health & Wellness',
+  comm:'Community & Nonprofit', media:'Tech, Media & Digital', event:'Entertainment', hosp:'Hospitality & Travel'
+};
+const COUNTRIES = {
+  AU:{name:'Australia', region:'Oceania'}, UK:{name:'United Kingdom', region:'Europe'}, IN:{name:'India', region:'South Asia'},
+  US:{name:'United States', region:'North America'}, CA:{name:'Canada', region:'North America'}
+};
+/* inline SVG flags (render the same on every OS, unlike emoji flags) */
+const UJ = '<rect width="60" height="30" fill="#012169"/><path d="M0 0L60 30M60 0L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0L60 30M60 0L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/>';
+const star = (cx,cy,r) => { let pts=[]; for(let i=0;i<14;i++){const a=Math.PI/7*i-Math.PI/2, rr=i%2?r*.45:r; pts.push((cx+rr*Math.cos(a)).toFixed(2)+','+(cy+rr*Math.sin(a)).toFixed(2));} return `<polygon points="${pts.join(' ')}" fill="#fff"/>`; };
+const FLAGS = {
+  US: '<svg viewBox="0 0 38 20" preserveAspectRatio="xMidYMid slice"><rect width="38" height="20" fill="#B22234"/>' +
+      [1,3,5,7,9,11].map(i=>`<rect y="${(i*20/13).toFixed(2)}" width="38" height="${(20/13).toFixed(2)}" fill="#fff"/>`).join('') +
+      '<rect width="15.2" height="10.77" fill="#3C3B6E"/>' +
+      [[2,2],[5,2],[8,2],[11,2],[3.5,4.2],[6.5,4.2],[9.5,4.2],[12.5,4.2],[2,6.4],[5,6.4],[8,6.4],[11,6.4],[3.5,8.6],[6.5,8.6],[9.5,8.6],[12.5,8.6]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r=".55" fill="#fff"/>`).join('') + '</svg>',
+  UK: '<svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice">' + UJ + '</svg>',
+  AU: '<svg viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice"><rect width="60" height="30" fill="#012169"/><g transform="scale(.5)">' + UJ + '</g>' +
+      star(15,22.5,4) + star(45,24.5,2.2) + star(39,13,2.2) + star(45,4.5,2.2) + star(51.5,11.5,2.2) + star(47.5,16,1.3) + '</svg>',
+  CA: '<svg viewBox="0 0 40 20" preserveAspectRatio="xMidYMid slice"><rect width="40" height="20" fill="#fff"/><rect width="10" height="20" fill="#D52B1E"/><rect x="30" width="10" height="20" fill="#D52B1E"/>' +
+      '<path fill="#D52B1E" d="M20 3.2l1.2 2.3 1.5-.6-.5 3.3 2.1-2 .5 1.3 2-.4-.7 2.3 1 .6-3.5 2.8.4 1.3-3.3-.4.1 3.1h-.8v-3.1l-3.3.4.4-1.3-3.5-2.8 1-.6-.7-2.3 2 .4.5-1.3 2.1 2-.5-3.3 1.5.6z"/></svg>',
+  IN: '<svg viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6.67" fill="#FF9933"/><rect y="13.33" width="30" height="6.67" fill="#138808"/>' +
+      '<circle cx="15" cy="10" r="2.7" fill="none" stroke="#000080" stroke-width=".55"/><circle cx="15" cy="10" r=".6" fill="#000080"/>' +
+      Array.from({length:12},(_,i)=>{const a=Math.PI/6*i;return `<line x1="15" y1="10" x2="${(15+2.7*Math.cos(a)).toFixed(2)}" y2="${(10+2.7*Math.sin(a)).toFixed(2)}" stroke="#000080" stroke-width=".25"/>`}).join('') + '</svg>'
+};
+const flag = k => `<span class="flagsvg" aria-hidden="true">${FLAGS[k]}</span>`;
+const GLOBE = '<svg class="globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>';
+const PROJECTS = [
+  // ---- New ----
+  {cat:'media', country:'IN', isNew:true, name:'PharmaVision AI', url:'https://pharmavision.ai/',
+   desc:'AI video-analytics platform for pharmaceutical manufacturing — turns existing CCTV into monitoring for people, processes and production lines.'},
+  {cat:'comm', country:'IN', isNew:true, name:'Progoti Development & Welfare Trust', url:'https://progotitrust.in/',
+   desc:'West Bengal non-profit working since 2017 on education, healthcare, women\'s empowerment and livelihoods — programmes, donations and volunteering.'},
+  // ---- Added from status sheet (verified live) ----
+  {cat:'fash', country:'AU', name:'CanCalc', url:'https://cancalc.au/', desc:'Perth (Thornlie, WA) store for printer ink, toner, calculators, printers and office supplies, plus printer repairs.'},
+  {cat:'well', country:'AU', name:'Herbivita', url:'https://harb-vita.com/', desc:'Online health store for medicines, OTC products, vitamins, supplements and Ayurvedic remedies.'},
+  {cat:'well', country:'AU', name:"M.E.N. — Men's Elective Network", url:'https://menshealthindia.org/', desc:"Men's health platform — health information, support groups, referrals and events."},
+  {cat:'well', country:'AU', name:'True Abode', url:'https://trueabodellc.com/', desc:'Structured sober-living home for men in recovery — programme details, house rules and intake contact.'},
+  {cat:'fash', country:'US', name:'County Bound', url:'https://county-bound.com/', desc:'Macclenny, Florida store for customisable printed hats, T-shirts and merchandise.'},
+  {cat:'comm', country:'US', name:'Denver Jewish Chamber of Commerce', url:'https://denverjewishchamber.com/', desc:'Business networking chamber — membership tiers, events calendar, member directory and benefactor sign-up.'},
+  {cat:'media', country:'US', name:'Corvannis (7Tel)', url:'https://corvannis.com/', desc:'Cloud communications provider — UCaaS, contact-centre, hosted VoIP and AI voice solutions for businesses.'},
+  {cat:'trade', country:'US', name:'Triangle Integration', url:'https://triangleintegration.net/', desc:'Raleigh, North Carolina smart-home automation and audio/video installation company.'},
+  {cat:'fash', country:'US', name:'Coastal Vitality', url:'https://coastalvitality.us/', desc:'E-commerce store for research-grade peptides with next-day US dispatch.'},
+  {cat:'fash', country:'IN', name:'Terravya', url:'https://terravya.in/', desc:'Kolkata brand for premium outdoor furniture, planters and décor for balconies, terraces and patios.'},
+  // ---- Retail & E-commerce ----
+  {cat:'fash', country:'US', name:'Wild Flower Bridal Studio', /* verified: Dripping Springs, TX */ dev:'https://shyamfuture.in/Wild-Flower-Bridal-Studio/dev/', desc:'Bridal styling studio site with a gallery-first layout for gowns, fittings and appointment booking.'},
+  {cat:'fash', country:'AU', name:'Happy Kookaburra', url:'https://happykookaburra.com.au/', desc:'Australian lifestyle brand site with a playful, colour-forward product presentation.'},
+  {cat:'fash', country:'AU', name:"Huey's Choice", url:'https://hueyschoice.com/', desc:'Australian surf-wax brand storefront — wax, accessories and surfwear, sold online and through surf shops worldwide.'},
+  {cat:'fash', country:'AU', name:'Ask Huey', url:'https://askhuey.com/', desc:'Online store for bold polarised sunglasses from Coolangatta, Queensland — product catalogue and WooCommerce checkout.'},
+  {cat:'fash', country:'AU', name:'Karl Monaghan Photography', url:'https://www.karlmonaghanphotography.com/', desc:'Geraldton, WA nature-photography gallery selling fine-art prints, with printing and custom framing services.'},
+  {cat:'fash', country:'UK', name:'Enduring Sunrise', url:'https://enduringsunrise.net/', desc:'E-commerce shop for handcrafted, biodegradable urns — adult, pet and keepsake ranges.'},
+  {cat:'fash', country:'AU', name:'Vivid Ink Tattoos', url:'https://www.vividinktattoos.com.au/', desc:'Bold, image-led studio site for an Australian tattoo shop — portfolio grid, artist bios, booking CTA.'},
+  {cat:'fash', country:'IN', name:'Shoe Wiz', dev:'https://shyamfuture.in/Shoe-Wiz/dev/', desc:'Footwear retail concept in active development — product catalogue and category browsing.'},
+  // ---- Professional ----
+  {cat:'prof', country:'US', name:'Seville Insurance', url:'https://sevilleins.com/', desc:'Insurance agency site structured around coverage types, quote requests and agent contact.'},
+  {cat:'prof', country:'US', name:'Eppard Family Bookkeeping', url:'https://eppardfamilybookkeeping.com/', desc:'Small-practice bookkeeping site focused on services offered and a straightforward inquiry path.'},
+  {cat:'prof', country:'US', name:'Aduana BA', url:'https://aduanaba.us/', desc:'Customs and import/export brokerage site laying out services for cross-border shipments.'},
+  {cat:'prof', country:'US', name:'Alfred Gibson', url:'https://alfredgibson.com/', desc:'Personal professional site built around credentials, background and direct contact.'},
+  {cat:'prof', country:'US', name:'Texas PI', url:'https://texaspi.co/', desc:'Private investigation firm site organised around case types and a confidential intake form.'},
+  {cat:'prof', country:'US', name:'RTH 2000', url:'https://rth2000.com/', desc:'Business services site with a clean corporate front end for company info and contact.'},
+  {cat:'prof', country:'US', name:'Kevin Kenny', url:'https://kevinkenny.us/', desc:'Personal brand site centred on bio, work history and a direct line of contact.'},
+  {cat:'prof', country:'US', name:'Acelytics Consulting', url:'https://acelyticsconsulting.com/', desc:'Business consulting site laying out services, approach and a lead-generation contact form.'},
+  {cat:'prof', country:'US', name:'Ethical Insure', url:'https://ethicalinsure.com/', desc:'Insurance brand site built around transparent policy explanations and a quote funnel.'},
+  // ---- Trades ----
+  {cat:'trade', country:'US', name:'Stance Construction', url:'https://stanceconstruction.com/', desc:'Construction contractor site showcasing project galleries and a quote request flow.'},
+  {cat:'trade', country:'CA', name:'Azores Cleaning', url:'https://www.azorescleaning.ca/', desc:'Residential and commercial cleaning service site with service areas and booking details.'},
+  {cat:'trade', country:'AU', name:'Giliam Electrical', url:'https://giliamelectrical.com.au/', desc:'Australian electrical contractor site covering residential and commercial service listings.'},
+  {cat:'trade', country:'US', name:'Total Design Source Tampa', url:'https://www.totaldesignsourcetampa.com/', desc:'Interior design and renovation studio site built around a portfolio of finished spaces.'},
+  {cat:'trade', country:'US', name:'Reface Right Cabinet Refacing', /* verified: US LLC */ url:'https://refacerightcabinetrefacing.com/', desc:'Cabinet refacing specialist site with before/after visuals and an estimate request form.'},
+  {cat:'trade', country:'AU', name:'Eclipse Drafting', url:'https://eclipsedrafting.com.au/', desc:'Australian drafting and design service site outlining plans, permits and project scope.'},
+  {cat:'trade', country:'US', name:'Hirschmann Homes', url:'https://hirschmannhomes.com/', desc:'Homebuilder site presenting floor plans, finished builds and a buyer inquiry path.'},
+  {cat:'trade', country:'AU', name:'Robust Quicklift', url:'https://robustquicklift.com/', desc:'WooCommerce store for car-lifting equipment — jack hoists, adapters, power units and garage flooring for workshops.'},
+  {cat:'trade', country:'AU', name:'Spatial Method', url:'https://spatialmethod.com.au/', desc:'Australian design/architecture studio site framed around process and completed spaces.'},
+  // ---- Wellness ----
+  {cat:'well', country:'US', name:'Carolyn & Kal Mental Wellness Center', /* verified: West Hollywood, CA */ url:'https://carolynandkalmentalwellnesscenter.com/', desc:'Mental health practice site with provider bios, service listings and a booking path.'},
+  {cat:'well', country:'US', name:'Thrivologie', url:'https://thrivologie.net/', desc:'Wellness coaching brand site built around programs, philosophy and client sign-up.'},
+  {cat:'well', country:'US', name:'Vertical Academy', url:'https://verticalacademy.us/', desc:'Fitness/training academy site laying out programs, schedules and membership sign-up.'},
+  {cat:'well', country:'US', name:'Brain Shine Bar', url:'https://brainshinebar.com/beta/', urlLabel:'Beta site', desc:'Concept wellness-bar site currently in beta, built around menu and experience preview.'},
+  // ---- Community ----
+  {cat:'comm', country:'US', name:'Kingdom Restoration of New Orleans', url:'https://kingdomrestorationofneworleans.org/', desc:'Faith-based community organisation site with service times, ministries and giving.'},
+  {cat:'comm', country:'US', name:'Your Voice Your Vision', url:'https://t-mamounellcyourvoicesyourvision.org/', desc:'Community advocacy nonprofit site centred on mission, programs and volunteer sign-up.'},
+  {cat:'comm', country:'AU', name:'Yahweh', url:'https://yahweh.net.au/', desc:'Australian faith community site with service info, teachings and congregation contact.'},
+  {cat:'comm', country:'AU', name:'Widauwird', url:'https://widauwird.com.au/', desc:'Australian community/cultural organisation site sharing programs and local resources.'},
+  {cat:'comm', country:'AU', name:'SC Seniors Festival', url:'https://scseniorsfestival.com.au/', desc:'Community festival site with event schedule, activities and registration details.'},
+  {cat:'comm', country:'AU', name:'AQA', url:'https://aqa.org.au/', desc:'Victorian disability organisation founded in 1987 — home and community services, peer support, allied health and events.'},
+  {cat:'comm', country:'AU', name:'Nolo Life', url:'https://nololife.org.au/', desc:'Australian nonprofit site focused on its cause, programs and supporter engagement.'},
+  // ---- Tech, Media & Digital ----
+  {cat:'media', country:'US', name:'Transforming Lives Publishing', url:'https://transforminglivespublishing.com/', desc:'Publishing house site presenting authors, titles and a catalogue for readers.'},
+  {cat:'media', country:'US', name:"It's MKaisen", url:'https://itsmkaisen.com/', desc:'Personal media/content brand site built around a distinct creative voice.'},
+  {cat:'media', country:'US', name:'Mass Media Labs', url:'https://massmedialabs.pro/', desc:'Marketing and media production agency site framed around services and reel.'},
+  {cat:'media', country:'US', name:'Sparkr Media', url:'https://sparkrmedia.us/', desc:'Digital marketing agency site organised around service packages and case studies.'},
+  {cat:'media', country:'IN', name:'Shyam Future', url:'https://shyamfuture.com/', desc:'Digital studio site presenting web design and development services and past work.'},
+  {cat:'media', country:'IN', name:'Shyam Advance', url:'https://shyamadvance.com/', desc:"Sister studio brand site rounding out the agency's service offering and portfolio."},
+  // ---- Entertainment ----
+  {cat:'event', country:'AU', name:'AAA Mobile DJ Services', url:'https://aaamobiledjservices.com.au/', desc:'Australian mobile DJ business site with packages, event types and booking form.'},
+  {cat:'event', country:'US', name:"Big Kev's Entertainment", url:'https://bigkevsentertainment.com/', desc:'Entertainment booking site showcasing acts, past events and inquiry contact.'},
+  {cat:'event', country:'AU', name:'Phantoms', url:'https://phantoms.com.au/', desc:'Australian sports/entertainment brand site with team info and fixture updates.'},
+  // ---- Hospitality ----
+  {cat:'hosp', country:'US', name:'Wags Play and Stay', url:'https://wagsplayandstay.com/', desc:'Pet daycare and boarding site with facility tour, rates and reservation form.'},
+  {cat:'hosp', country:'AU', name:'Bridge Motor Inn Tocumwal', url:'https://www.bridgemotorinntocumwal.com.au/', desc:'Regional Australian motel site with room types, rates and direct booking details.'},
+  {cat:'hosp', country:'AU', name:'Halls Creek Motel', url:'https://hallscreekmotel.com.au/', desc:'Australian outback motel site presenting accommodation, amenities and contact.'},
+  {cat:'hosp', country:'UK', name:'A.Wong', url:'https://www.awong.co.uk/', desc:'Two Michelin-starred London restaurant site with menus, reservations and chef story.'}
+];
+
+/* ---------- access gate ---------- */
+/* Access code is stored only as a SHA-256 hash — the code itself is not in this file.
+   To change it: run  printf 'NEWCODE' | sha256sum  (or any online SHA-256 tool) and paste the result below. */
+const ACCESS_HASH = "bee111eca90c948fa76c0147870d9d6e44c7a589a6805292637e9537f941292e";
+function sha256(str){
+  const K=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+  const b=new TextEncoder().encode(str), l=b.length, n=((l+9+63)>>6)<<6, m=new Uint8Array(n);
+  m.set(b); m[l]=0x80; const dv=new DataView(m.buffer); dv.setUint32(n-4,l*8);
+  let H=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+  const r=(x,k)=>(x>>>k)|(x<<(32-k)), w=new Uint32Array(64);
+  for(let o=0;o<n;o+=64){
+    for(let i=0;i<16;i++) w[i]=dv.getUint32(o+i*4);
+    for(let i=16;i<64;i++){const s0=r(w[i-15],7)^r(w[i-15],18)^(w[i-15]>>>3), s1=r(w[i-2],17)^r(w[i-2],19)^(w[i-2]>>>10); w[i]=(w[i-16]+s0+w[i-7]+s1)|0;}
+    let [a,bb,c,d,e,f,g,h]=H;
+    for(let i=0;i<64;i++){const t1=(h+(r(e,6)^r(e,11)^r(e,25))+((e&f)^(~e&g))+K[i]+w[i])|0, t2=((r(a,2)^r(a,13)^r(a,22))+((a&bb)^(a&c)^(bb&c)))|0; h=g;g=f;f=e;e=(d+t1)|0;d=c;c=bb;bb=a;a=(t1+t2)|0;}
+    H=H.map((v,i)=>(v+[a,bb,c,d,e,f,g,h][i])|0);
+  }
+  return H.map(v=>(v>>>0).toString(16).padStart(8,'0')).join('');
+}
+function unlock(){ document.getElementById('workGate').hidden = true; document.getElementById('workGate').style.display='none'; document.getElementById('workContent').hidden = false; loadShots(); }
+function checkPassword(){
+  if(sha256(document.getElementById('gate-input').value.trim()) === ACCESS_HASH){
+    try{ sessionStorage.setItem('studio_unlocked','yes'); }catch(e){}
+    unlock();
+    document.getElementById('work').scrollIntoView({behavior:'smooth', block:'start'});
+  } else { document.getElementById('gate-error').style.display='block'; document.getElementById('gate-input').select(); }
+}
+
+/* ---------- render ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const host = u => u ? u.replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,'') : '';
+const arrow = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M8 7h9v9"/></svg>';
+const shotSrc = u => 'https://s.wordpress.com/mshots/v1/' + encodeURIComponent(u) + '?w=1000&h=660';
+
+const sorted = [...PROJECTS].sort((a,b) => (b.isNew?1:0) - (a.isNew?1:0));
+const grid = $('#grid');
+sorted.forEach((p,i) => {
+  const primary = p.url || p.dev;
+  const c = COUNTRIES[p.country];
+  const initials = p.name.replace(/[^A-Za-z ]/g,'').split(' ').filter(Boolean).slice(0,2).map(w=>w[0]).join('');
+  const el = document.createElement('article');
+  el.className = 'card';
+  el.dataset.cat = p.cat; el.dataset.country = p.country;
+  el.dataset.search = (p.name+' '+p.desc+' '+CATEGORIES[p.cat]+' '+c.name+' '+host(primary)).toLowerCase();
+  el.innerHTML = `
+    <a class="shot" href="${esc(primary)}" target="_blank" rel="noopener" aria-label="Open ${esc(p.name)}">
+      <div class="bar"><i></i><i></i><i></i><em>${esc(host(primary))}</em></div>
+      <div class="ph">${esc(initials)}</div>
+      <img data-src="${esc(shotSrc(primary))}" alt="Screenshot of ${esc(p.name)}" loading="lazy">
+      ${p.isNew ? '<span class="new-tag">New</span>' : ''}
+      <span class="view">View live ↗</span>
+    </a>
+    <div class="body">
+      <div class="meta"><span class="cat">${esc(CATEGORIES[p.cat])}</span><span class="flag" title="${esc(c.name)}">${flag(p.country)}${esc(p.country)}</span></div>
+      <h3>${esc(p.name)}</h3>
+      <p>${esc(p.desc)}</p>
+      <div class="links">
+        ${p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.urlLabel || 'Visit site')} ${arrow}</a>` : ''}
+        ${p.dev ? `<a class="dev" href="${esc(p.dev)}" target="_blank" rel="noopener">Dev build ${arrow}</a>` : ''}
+      </div>
+    </div>`;
+  grid.insertBefore(el, $('#empty'));
+});
+const cards = [...document.querySelectorAll('.card')];
+
+/* screenshots load only after unlock */
+let shotsLoaded = false;
+function loadShots(){
+  if(shotsLoaded) return; shotsLoaded = true;
+  document.querySelectorAll('.shot img').forEach(img => {
+    img.onload = () => { if(img.naturalWidth > 50){ img.classList.add('loaded'); img.previousElementSibling.style.display='none'; } };
+    img.onerror = () => img.remove();
+    img.src = img.dataset.src;
+  });
+}
+
+/* ---------- filters ---------- */
+const state = {cat:'all', country:'all', q:''};
+const chipsEl = $('#chips');
+[['all','All work'], ...Object.entries(CATEGORIES)].forEach(([k,label]) => {
+  const b = document.createElement('button');
+  b.className = 'chip' + (k==='all'?' active':''); b.dataset.filter = k;
+  b.innerHTML = `${esc(label)} <sup></sup>`;
+  b.onclick = () => { state.cat = k; apply(); };
+  chipsEl.appendChild(b);
+});
+const cdrop = $('#cdrop'), cBtn = $('#cdropBtn'), cList = $('#cdropList');
+function buildCountryOptions(){
+  const pool = PROJECTS.filter(p => state.cat==='all' || p.cat===state.cat);
+  const items = [['all','All countries','Worldwide',pool.length]];
+  Object.entries(COUNTRIES).map(([k,c]) => [k,c.name,c.region,pool.filter(p=>p.country===k).length])
+    .sort((a,b)=>b[3]-a[3]).forEach(x=>items.push(x));
+  cList.innerHTML = '<li class="hd" role="presentation">Filter by country</li>' + items.map(([k,name,reg,n]) => `
+    <li role="option" id="opt-${k}" data-v="${k}" aria-selected="${state.country===k}" ${n||k==='all'?'':'aria-disabled="true"'}>
+      ${k==='all' ? `<span class="globe-ico">${GLOBE}</span>` : flag(k)}
+      <span class="nm">${esc(name)}<small>${esc(reg)}</small></span><span class="ct">${n}</span>
+    </li>`).join('');
+  const cur = items.find(i=>i[0]===state.country);
+  $('#cdropIco').innerHTML = state.country==='all' ? GLOBE : flag(state.country);
+  $('#cdropLabel').textContent = cur[1];
+  $('#cdropN').textContent = cur[3];
+}
+const opts = () => [...cList.querySelectorAll('li[role=option]:not([aria-disabled=true])')];
+let fIdx = -1;
+function setFocus(i){ const o=opts(); if(!o.length) return; fIdx=(i+o.length)%o.length; o.forEach((el,j)=>el.classList.toggle('focus',j===fIdx)); cList.setAttribute('aria-activedescendant',o[fIdx].id); o[fIdx].scrollIntoView({block:'nearest'}); }
+function openDrop(){ cdrop.classList.add('open'); cBtn.setAttribute('aria-expanded','true'); cList.focus({preventScroll:true}); setFocus(opts().findIndex(o=>o.dataset.v===state.country)); }
+function closeDrop(focusBtn){ cdrop.classList.remove('open'); cBtn.setAttribute('aria-expanded','false'); if(focusBtn) cBtn.focus(); }
+function choose(v){ state.country = v; closeDrop(true); apply(); }
+cBtn.onclick = () => cdrop.classList.contains('open') ? closeDrop() : openDrop();
+cBtn.onkeydown = e => { if(e.key==='ArrowDown'||e.key==='ArrowUp'){ e.preventDefault(); openDrop(); } };
+cList.onclick = e => { const li=e.target.closest('li[role=option]'); if(li && li.getAttribute('aria-disabled')!=='true') choose(li.dataset.v); };
+cList.onkeydown = e => {
+  if(e.key==='ArrowDown'){ e.preventDefault(); setFocus(fIdx+1); }
+  else if(e.key==='ArrowUp'){ e.preventDefault(); setFocus(fIdx-1); }
+  else if(e.key==='Enter'||e.key===' '){ e.preventDefault(); const o=opts()[fIdx]; if(o) choose(o.dataset.v); }
+  else if(e.key==='Escape'||e.key==='Tab'){ closeDrop(e.key==='Escape'); }
+};
+document.addEventListener('click', e => { if(!cdrop.contains(e.target)) closeDrop(); });
+$('#q').oninput = e => { state.q = e.target.value.trim().toLowerCase(); apply(); };
+$('#reset').onclick = () => { state.cat='all'; state.country='all'; state.q=''; $('#q').value=''; apply(); };
+
+function apply(){
+  document.querySelectorAll('.chip').forEach(ch => {
+    ch.classList.toggle('active', ch.dataset.filter===state.cat);
+    const k = ch.dataset.filter;
+    ch.querySelector('sup').textContent = PROJECTS.filter(p => (k==='all'||p.cat===k) && (state.country==='all'||p.country===state.country)).length;
+  });
+  buildCountryOptions();
+  let shown = 0;
+  cards.forEach(card => {
+    const ok = (state.cat==='all' || card.dataset.cat===state.cat) &&
+               (state.country==='all' || card.dataset.country===state.country) &&
+               (!state.q || card.dataset.search.includes(state.q));
+    card.style.display = ok ? '' : 'none';
+    if(ok){ shown++; card.style.animation='none'; card.offsetHeight; card.style.animation=''; }
+  });
+  $('#empty').style.display = shown ? 'none' : 'block';
+  const parts = [];
+  if(state.cat!=='all') parts.push(CATEGORIES[state.cat]);
+  if(state.country!=='all') parts.push(COUNTRIES[state.country].name);
+  $('#countNote').innerHTML = `Showing <b>${shown}</b> of ${PROJECTS.length} projects${parts.length ? ' · ' + esc(parts.join(' · ')) : ''}`;
+  $('#reset').style.display = (state.cat!=='all'||state.country!=='all'||state.q) ? 'inline' : 'none';
+}
+
+/* stats */
+$('#statProjects').textContent = PROJECTS.length;
+document.querySelectorAll('.js-count').forEach(el => el.textContent = PROJECTS.length);
+$('#statCountries').textContent = new Set(PROJECTS.map(p=>p.country)).size;
+apply();
+
+try{ if(sessionStorage.getItem('studio_unlocked')==='yes') unlock(); }catch(e){}
+
+/* ---------- mobile menu ---------- */
+(function(){
+  const btn = document.getElementById('menuBtn'), panel = document.getElementById('mnav');
+  const setOpen = open => {
+    document.body.classList.toggle('menu-open', open);
+    btn.setAttribute('aria-expanded', open); btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    panel.toggleAttribute('inert', !open);
+    if(open) panel.querySelector('a').focus({preventScroll:true});
+  };
+  panel.setAttribute('inert','');
+  btn.addEventListener('click', () => setOpen(!document.body.classList.contains('menu-open')));
+  panel.addEventListener('click', e => { if(e.target.closest('a[href^="#"]')) setOpen(false); });
+  document.addEventListener('keydown', e => { if(e.key==='Escape' && document.body.classList.contains('menu-open')){ setOpen(false); btn.focus(); } });
+  matchMedia('(min-width:861px)').addEventListener('change', e => { if(e.matches) setOpen(false); });
+
+  /* highlight the section currently on screen, in both menus */
+  const ids = ['top','work','about','services','contact'];
+  const links = [...document.querySelectorAll('.nav-links a, .mnav li a')];
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => { if(en.isIntersecting){ const id = en.target.id;
+      links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#'+id)); } });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  ids.forEach(id => { const el = document.getElementById(id); if(el) io.observe(el); });
+})();
+</script>
+</body>
+</html>

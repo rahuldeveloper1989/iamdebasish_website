@@ -1,0 +1,593 @@
+[
+ {
+  "cat": "media",
+  "country": "IN",
+  "isNew": true,
+  "name": "PharmaVision AI",
+  "url": "https://pharmavision.ai/",
+  "desc": "AI video-analytics platform for pharmaceutical manufacturing — turns existing CCTV into monitoring for people, processes and production lines."
+ },
+ {
+  "cat": "comm",
+  "country": "IN",
+  "isNew": true,
+  "name": "Progoti Development & Welfare Trust",
+  "url": "https://progotitrust.in/",
+  "desc": "West Bengal non-profit working since 2017 on education, healthcare, women's empowerment and livelihoods — programmes, donations and volunteering."
+ },
+ {
+  "cat": "fash",
+  "country": "AU",
+  "name": "CanCalc",
+  "url": "https://cancalc.au/",
+  "desc": "Perth (Thornlie, WA) store for printer ink, toner, calculators, printers and office supplies, plus printer repairs."
+ },
+ {
+  "cat": "well",
+  "country": "AU",
+  "name": "Herbivita",
+  "url": "https://harb-vita.com/",
+  "desc": "Online health store for medicines, OTC products, vitamins, supplements and Ayurvedic remedies."
+ },
+ {
+  "cat": "well",
+  "country": "AU",
+  "name": "M.E.N. — Men's Elective Network",
+  "url": "https://menshealthindia.org/",
+  "desc": "Men's health platform — health information, support groups, referrals and events."
+ },
+ {
+  "cat": "well",
+  "country": "AU",
+  "name": "True Abode",
+  "url": "https://trueabodellc.com/",
+  "desc": "Structured sober-living home for men in recovery — programme details, house rules and intake contact."
+ },
+ {
+  "cat": "fash",
+  "country": "US",
+  "name": "County Bound",
+  "url": "https://county-bound.com/",
+  "desc": "Macclenny, Florida store for customisable printed hats, T-shirts and merchandise."
+ },
+ {
+  "cat": "comm",
+  "country": "US",
+  "name": "Denver Jewish Chamber of Commerce",
+  "url": "https://denverjewishchamber.com/",
+  "desc": "Business networking chamber — membership tiers, events calendar, member directory and benefactor sign-up."
+ },
+ {
+  "cat": "media",
+  "country": "US",
+  "name": "Corvannis (7Tel)",
+  "url": "https://corvannis.com/",
+  "desc": "Cloud communications provider — UCaaS, contact-centre, hosted VoIP and AI voice solutions for businesses."
+ },
+ {
+  "cat": "trade",
+  "country": "US",
+  "name": "Triangle Integration",
+  "url": "https://triangleintegration.net/",
+  "desc": "Raleigh, North Carolina smart-home automation and audio/video installation company."
+ },
+ {
+  "cat": "fash",
+  "country": "US",
+  "name": "Coastal Vitality",
+  "url": "https://coastalvitality.us/",
+  "desc": "E-commerce store for research-grade peptides with next-day US dispatch."
+ },
+ {
+  "cat": "fash",
+  "country": "IN",
+  "name": "Terravya",
+  "url": "https://terravya.in/",
+  "desc": "Kolkata brand for premium outdoor furniture, planters and décor for balconies, terraces and patios."
+ },
+ {
+  "cat": "fash",
+  "country": "US",
+  "name": "Wild Flower Bridal Studio",
+  "dev": "https://shyamfuture.in/Wild-Flower-Bridal-Studio/dev/",
+  "desc": "Bridal styling studio site with a gallery-first layout for gowns, fittings and appointment booking."
+ },
+ {
+  "cat": "fash",
+  "country": "AU",
+  "name": "Happy Kookaburra",
+  "url": "https://happykookaburra.com.au/",
+  "desc": "Australian lifestyle brand site with a playful, colour-forward product presentation."
+ },
+ {
+  "cat": "fash",
+  "country": "AU",
+  "name": "Huey's Choice",
+  "url": "https://hueyschoice.com/",
+  "desc": "Australian surf-wax brand storefront — wax, accessories and surfwear, sold online and through surf shops worldwide."
+ },
+ {
+  "cat": "fash",
+  "country": "AU",
+  "name": "Ask Huey",
+  "url": "https://askhuey.com/",
+  "desc": "Online store for bold polarised sunglasses from Coolangatta, Queensland — product catalogue and WooCommerce checkout."
+ },
+ {
+  "cat": "fash",
+  "country": "AU",
+  "name": "Karl Monaghan Photography",
+  "url": "https://www.karlmonaghanphotography.com/",
+  "desc": "Geraldton, WA nature-photography gallery selling fine-art prints, with printing and custom framing services."
+ },
+ {
+  "cat": "fash",
+  "country": "UK",
+  "name": "Enduring Sunrise",
+  "url": "https://enduringsunrise.net/",
+  "desc": "E-commerce shop for handcrafted, biodegradable urns — adult, pet and keepsake ranges."
+ },
+ {
+  "cat": "fash",
+  "country": "AU",
+  "name": "Vivid Ink Tattoos",
+  "url": "https://www.vividinktattoos.com.au/",
+  "desc": "Bold, image-led studio site for an Australian tattoo shop — portfolio grid, artist bios, booking CTA."
+ },
+ {
+  "cat": "prof",
+  "country": "US",
+  "name": "Seville Insurance",
+  "url": "https://sevilleins.com/",
+  "desc": "Insurance agency site structured around coverage types, quote requests and agent contact."
+ },
+ {
+  "cat": "prof",
+  "country": "US",
+  "name": "Eppard Family Bookkeeping",
+  "url": "https://eppardfamilybookkeeping.com/",
+  "desc": "Small-practice bookkeeping site focused on services offered and a straightforward inquiry path."
+ },
+ {
+  "cat": "prof",
+  "country": "US",
+  "name": "Aduana BA",
+  "url": "https://aduanaba.us/",
+  "desc": "Customs and import/export brokerage site laying out services for cross-border shipments."
+ },
+ {
+  "cat": "prof",
+  "country": "US",
+  "name": "Alfred Gibson",
+  "url": "https://alfredgibson.com/",
+  "desc": "Personal professional site built around credentials, background and direct contact."
+ },
+ {
+  "cat": "prof",
+  "country": "US",
+  "name": "Texas PI",
+  "url": "https://texaspi.co/",
+  "desc": "Private investigation firm site organised around case types and a confidential intake form."
+ },
+ {
+  "cat": "prof",
+  "country": "US",
+  "name": "RTH 2000",
+  "url": "https://rth2000.com/",
+  "desc": "Business services site with a clean corporate front end for company info and contact."
+ },
+ {
+  "cat": "prof",
+  "country": "US",
+  "name": "Kevin Kenny",
+  "url": "https://kevinkenny.us/",
+  "desc": "Personal brand site centred on bio, work history and a direct line of contact."
+ },
+ {
+  "cat": "prof",
+  "country": "US",
+  "name": "Acelytics Consulting",
+  "url": "https://acelyticsconsulting.com/",
+  "desc": "Business consulting site laying out services, approach and a lead-generation contact form."
+ },
+ {
+  "cat": "prof",
+  "country": "US",
+  "name": "Ethical Insure",
+  "url": "https://ethicalinsure.com/",
+  "desc": "Insurance brand site built around transparent policy explanations and a quote funnel."
+ },
+ {
+  "cat": "trade",
+  "country": "US",
+  "name": "Stance Construction",
+  "url": "https://stanceconstruction.com/",
+  "desc": "Construction contractor site showcasing project galleries and a quote request flow."
+ },
+ {
+  "cat": "trade",
+  "country": "CA",
+  "name": "Azores Cleaning",
+  "url": "https://www.azorescleaning.ca/",
+  "desc": "Residential and commercial cleaning service site with service areas and booking details."
+ },
+ {
+  "cat": "trade",
+  "country": "AU",
+  "name": "Giliam Electrical",
+  "url": "https://giliamelectrical.com.au/",
+  "desc": "Australian electrical contractor site covering residential and commercial service listings."
+ },
+ {
+  "cat": "trade",
+  "country": "US",
+  "name": "Total Design Source Tampa",
+  "url": "https://www.totaldesignsourcetampa.com/",
+  "desc": "Interior design and renovation studio site built around a portfolio of finished spaces."
+ },
+ {
+  "cat": "trade",
+  "country": "US",
+  "name": "Reface Right Cabinet Refacing",
+  "url": "https://refacerightcabinetrefacing.com/",
+  "desc": "Cabinet refacing specialist site with before/after visuals and an estimate request form."
+ },
+ {
+  "cat": "trade",
+  "country": "AU",
+  "name": "Eclipse Drafting",
+  "url": "https://eclipsedrafting.com.au/",
+  "desc": "Australian drafting and design service site outlining plans, permits and project scope."
+ },
+ {
+  "cat": "trade",
+  "country": "US",
+  "name": "Hirschmann Homes",
+  "url": "https://hirschmannhomes.com/",
+  "desc": "Homebuilder site presenting floor plans, finished builds and a buyer inquiry path."
+ },
+ {
+  "cat": "trade",
+  "country": "AU",
+  "name": "Robust Quicklift",
+  "url": "https://robustquicklift.com/",
+  "desc": "WooCommerce store for car-lifting equipment — jack hoists, adapters, power units and garage flooring for workshops."
+ },
+ {
+  "cat": "trade",
+  "country": "AU",
+  "name": "Spatial Method",
+  "url": "https://spatialmethod.com.au/",
+  "desc": "Australian design/architecture studio site framed around process and completed spaces."
+ },
+ {
+  "cat": "well",
+  "country": "US",
+  "name": "Carolyn & Kal Mental Wellness Center",
+  "url": "https://carolynandkalmentalwellnesscenter.com/",
+  "desc": "Mental health practice site with provider bios, service listings and a booking path."
+ },
+ {
+  "cat": "well",
+  "country": "US",
+  "name": "Thrivologie",
+  "url": "https://thrivologie.net/",
+  "desc": "Wellness coaching brand site built around programs, philosophy and client sign-up."
+ },
+ {
+  "cat": "well",
+  "country": "US",
+  "name": "Vertical Academy",
+  "url": "https://verticalacademy.us/",
+  "desc": "Fitness/training academy site laying out programs, schedules and membership sign-up."
+ },
+ {
+  "cat": "well",
+  "country": "US",
+  "name": "Brain Shine Bar",
+  "url": "https://brainshinebar.com/beta/",
+  "urlLabel": "Beta site",
+  "desc": "Concept wellness-bar site currently in beta, built around menu and experience preview."
+ },
+ {
+  "cat": "comm",
+  "country": "US",
+  "name": "Kingdom Restoration of New Orleans",
+  "url": "https://kingdomrestorationofneworleans.org/",
+  "desc": "Faith-based community organisation site with service times, ministries and giving."
+ },
+ {
+  "cat": "comm",
+  "country": "US",
+  "name": "Your Voice Your Vision",
+  "url": "https://t-mamounellcyourvoicesyourvision.org/",
+  "desc": "Community advocacy nonprofit site centred on mission, programs and volunteer sign-up."
+ },
+ {
+  "cat": "comm",
+  "country": "AU",
+  "name": "Yahweh",
+  "url": "https://yahweh.net.au/",
+  "desc": "Australian faith community site with service info, teachings and congregation contact."
+ },
+ {
+  "cat": "comm",
+  "country": "AU",
+  "name": "Widauwird",
+  "url": "https://widauwird.com.au/",
+  "desc": "Australian community/cultural organisation site sharing programs and local resources."
+ },
+ {
+  "cat": "comm",
+  "country": "AU",
+  "name": "SC Seniors Festival",
+  "url": "https://scseniorsfestival.com.au/",
+  "desc": "Sunshine Coast Seniors Festival — Seniors Expo, Senior Leadership Awards and LifeStyle 55+ Magazine."
+ },
+ {
+  "cat": "comm",
+  "country": "AU",
+  "name": "AQA",
+  "url": "https://aqa.org.au/",
+  "desc": "Victorian disability organisation founded in 1987 — home and community services, peer support, allied health and events."
+ },
+ {
+  "cat": "comm",
+  "country": "AU",
+  "name": "Nolo Life",
+  "url": "https://nololife.org.au/",
+  "desc": "Australian nonprofit site focused on its cause, programs and supporter engagement."
+ },
+ {
+  "cat": "media",
+  "country": "US",
+  "name": "Transforming Lives Publishing",
+  "url": "https://transforminglivespublishing.com/",
+  "desc": "Publishing house site presenting authors, titles and a catalogue for readers."
+ },
+ {
+  "cat": "media",
+  "country": "US",
+  "name": "It's MKaisen",
+  "url": "https://itsmkaisen.com/",
+  "desc": "Personal media/content brand site built around a distinct creative voice."
+ },
+ {
+  "cat": "media",
+  "country": "US",
+  "name": "Mass Media Labs",
+  "url": "https://massmedialabs.pro/",
+  "desc": "Marketing and media production agency site framed around services and reel."
+ },
+ {
+  "cat": "media",
+  "country": "US",
+  "name": "Sparkr Media",
+  "url": "https://sparkrmedia.us/",
+  "desc": "Digital marketing agency site organised around service packages and case studies."
+ },
+ {
+  "cat": "media",
+  "country": "IN",
+  "name": "Shyam Future",
+  "url": "https://shyamfuture.com/",
+  "desc": "Digital studio site presenting web design and development services and past work."
+ },
+ {
+  "cat": "media",
+  "country": "IN",
+  "name": "Shyam Advance",
+  "url": "https://shyamadvance.com/",
+  "desc": "Sister studio brand site rounding out the agency's service offering and portfolio."
+ },
+ {
+  "cat": "event",
+  "country": "AU",
+  "name": "AAA Mobile DJ Services",
+  "url": "https://aaamobiledjservices.com.au/",
+  "desc": "Australian mobile DJ business site with packages, event types and booking form."
+ },
+ {
+  "cat": "event",
+  "country": "US",
+  "name": "Big Kev's Entertainment",
+  "url": "https://bigkevsentertainment.com/",
+  "desc": "Entertainment booking site showcasing acts, past events and inquiry contact."
+ },
+ {
+  "cat": "event",
+  "country": "AU",
+  "name": "Phantoms",
+  "url": "https://phantoms.com.au/",
+  "desc": "Community basketball club founded in 1976 in Chirnside Park, Victoria — teams, news and club information."
+ },
+ {
+  "cat": "hosp",
+  "country": "US",
+  "name": "Wags Play and Stay",
+  "url": "https://wagsplayandstay.com/",
+  "desc": "Pet daycare and boarding site with facility tour, rates and reservation form."
+ },
+ {
+  "cat": "hosp",
+  "country": "AU",
+  "name": "Bridge Motor Inn Tocumwal",
+  "url": "https://www.bridgemotorinntocumwal.com.au/",
+  "desc": "Regional Australian motel site with room types, rates and direct booking details."
+ },
+ {
+  "cat": "hosp",
+  "country": "AU",
+  "name": "Halls Creek Motel",
+  "url": "https://hallscreekmotel.com.au/",
+  "desc": "Australian outback motel site presenting accommodation, amenities and contact."
+ },
+ {
+  "cat": "hosp",
+  "country": "UK",
+  "name": "A.Wong",
+  "url": "https://www.awong.co.uk/",
+  "desc": "Two Michelin-starred London restaurant site with menus, reservations and chef story."
+ },
+ {
+  "cat": "fash",
+  "country": "AU",
+  "name": "Aussie Swings",
+  "url": "https://aussieswings.com.au/",
+  "desc": "Online store for Australian-made playground and kindergarten swings, including recycled-tyre swings, for schools, councils and families."
+ },
+ {
+  "cat": "prof",
+  "country": "AU",
+  "name": "Sydney Strata Inspections",
+  "url": "https://sydneystratainspections.com.au/",
+  "desc": "Flat-fee strata reports across the Sydney metro area, compiled from historical strata records and delivered within 48 hours."
+ },
+ {
+  "cat": "trade",
+  "country": "AU",
+  "name": "McClelland Electrical",
+  "url": "https://mcclellandelectrical.com.au/",
+  "desc": "Australian electrical contractor site covering services, service areas and a quote request path."
+ },
+ {
+  "cat": "fash",
+  "country": "AU",
+  "name": "Turbo Gemini — Engineered Performance",
+  "url": "https://turbogemini.com/",
+  "desc": "Ballarat e-commerce store for performance parts — turbo kits, carburettors, fuel injection and brake kits for Holden Gemini cars."
+ },
+ {
+  "cat": "event",
+  "country": "AU",
+  "name": "Melbourne Amusement Hire",
+  "url": "https://melbourneamusementhire.com.au/",
+  "desc": "Hire of amusement rides, inflatables, sideshow games and food trucks for school fetes, festivals and private parties."
+ },
+ {
+  "cat": "well",
+  "country": "AU",
+  "name": "Ray Cvitan Hair Design",
+  "url": "https://raycvitanhairdesign.com.au/",
+  "desc": "Hair salon in Mirrabooka, WA — styling and cuts with online booking."
+ },
+ {
+  "cat": "comm",
+  "country": "AU",
+  "name": "Victorian Masters Squash Association",
+  "url": "https://vmsasquash.com.au/",
+  "desc": "Squash association founded in 1980 — tournaments, pennant leagues, news and membership for players aged 35+."
+ },
+ {
+  "cat": "prof",
+  "country": "AU",
+  "name": "Elite Editing",
+  "url": "https://www.eliteediting.com.au/",
+  "desc": "Academic editing service for theses, essays and journal articles, delivered by PhD-qualified editors."
+ },
+ {
+  "cat": "trade",
+  "country": "AU",
+  "name": "Complete Pipe Systems",
+  "url": "https://completepipesystems.com.au/",
+  "desc": "Polyethylene pipe fabrication and installation for mining, construction, agriculture and horticulture in SA and Queensland."
+ },
+ {
+  "cat": "media",
+  "country": "US",
+  "name": "Julia Holenstein",
+  "url": "https://juliaholenstein.com/",
+  "desc": "Portfolio site for a visual storyteller and creative director building brand campaigns."
+ },
+ {
+  "cat": "media",
+  "country": "US",
+  "name": "Melvin P. Moy",
+  "url": "https://melvinmoy.com/",
+  "desc": "Official site of a Motown songwriter, producer and author of \"Motown & Vietnam\" — book, music credits and appearances."
+ },
+ {
+  "cat": "well",
+  "country": "US",
+  "name": "KatyCoach",
+  "url": "https://katycoach.com/",
+  "desc": "Holistic life-coaching platform sharing short video \"pearls of wisdom\" on relationships, health, parenting and more."
+ },
+ {
+  "cat": "fash",
+  "country": "UK",
+  "name": "Screen Refurbishment",
+  "url": "https://www.screenrefurbishment.co.uk/",
+  "desc": "UK mail-in repair service for cracked phone, tablet and smartwatch glass, keeping the original display."
+ },
+ {
+  "cat": "well",
+  "country": "AU",
+  "name": "iAgeWell",
+  "url": "https://iagewell.com.au/",
+  "desc": "E-commerce site for iAgeWell, the Sunshine Coast seniors' wellbeing brand behind the iAgeWell Seniors Festival."
+ },
+ {
+  "cat": "prof",
+  "country": "US",
+  "name": "Mac's Firearms Service",
+  "url": "https://www.macsffl.com/",
+  "desc": "Licensed FFL in Franklin, Tennessee — firearm transfers, consignments and private-party transfers, by appointment."
+ },
+ {
+  "cat": "event",
+  "country": "US",
+  "name": "Lotto Alaska",
+  "url": "https://lottoalaska.com/",
+  "desc": "State-licensed Alaska lottery site: online ticket sales, live jackpots and draw schedules, with proceeds supporting local nonprofits."
+ },
+ {
+  "cat": "comm",
+  "country": "UK",
+  "name": "Shri Pushti Parivar",
+  "url": "https://www.pushtiparivar.com/",
+  "desc": "Community website and WooCommerce store for Shri Pushti Parivar, a UK-based Pushtimarg devotional community."
+ },
+ {
+  "cat": "hosp",
+  "country": "AU",
+  "name": "Oak Flats Charcoal Chicken & Curry",
+  "url": "https://oakflatscharcoalchicken.com.au/",
+  "desc": "Oak Flats, NSW takeaway: charcoal chicken, Indian curries and burgers, with online ordering and catering."
+ },
+ {
+  "cat": "prof",
+  "country": "IN",
+  "name": "Adjudicate Kennel",
+  "url": "https://adjudicatekennel.co.in/",
+  "desc": "Kolkata kennel for ethically bred Cavalier King Charles Spaniel puppies from health-tested parents."
+ },
+ {
+  "cat": "trade",
+  "country": "AU",
+  "name": "9R Solutions",
+  "url": "https://9rsolutionsllc.com/",
+  "desc": "Flatbed freight transport and vehicle recovery company: services, coverage and quote requests."
+ },
+ {
+  "cat": "prof",
+  "country": "IN",
+  "name": "Vandana Sahu — The Business Coach",
+  "url": "https://vandanasahuthebusinesscoach.in/",
+  "desc": "Business coaching and training site covering time management, strategy building and project management, with a blog."
+ },
+ {
+  "cat": "prof",
+  "country": "US",
+  "name": "Debras",
+  "dev": "https://shyamfuture.in/Debras/dev/",
+  "desc": "Business website for a US client — built and running on the development server ahead of launch."
+ },
+ {
+  "cat": "well",
+  "country": "IN",
+  "name": "Satyajit Diagnostic Centre",
+  "url": "https://satyajitdiagnosticcentre.com/",
+  "desc": "Multi-specialty nursing home and diagnostic centre in Jaynagar, West Bengal: 24x7 CT scan, emergency & ICU care and surgical services."
+ }
+]
